@@ -1,0 +1,201 @@
+OrderID,Product,Category,Quantity,Price,Date,Region
+1,Table,Furniture,1,250,2023-01-07,Kano
+2,Shoes,Fashion,2,50,2023-02-05,Lagos
+3,Table,Furniture,5,250,2023-01-23,Ibadan
+4,Book,Stationery,1,15,2023-01-08,Lagos
+5,Shoes,Fashion,2,50,2023-05-10,Ibadan
+6,Laptop,Tech,5,700,2023-02-20,Ibadan
+7,Book,Stationery,2,15,2023-04-25,Ibadan
+8,Shirt,Fashion,1,30,2023-02-10,Port Harcourt
+9,Watch,Fashion,3,120,2023-02-09,Abuja
+10,Watch,Fashion,1,120,2023-01-24,Port Harcourt
+11,Phone,Tech,3,500,2023-03-30,Ibadan
+12,Shirt,Fashion,1,30,2023-04-28,Ibadan
+13,Phone,Tech,4,500,2023-01-21,Ibadan
+14,Shirt,Fashion,5,30,2023-04-03,Ibadan
+15,Shoes,Fashion,1,50,2023-01-12,Abuja
+16,Shirt,Fashion,1,30,2023-03-01,Lagos
+17,Book,Stationery,3,15,2023-04-27,Kano
+18,Headphones,Tech,3,100,2023-04-01,Abuja
+19,Table,Furniture,3,250,2023-06-29,Lagos
+20,Chair,Furniture,2,150,2023-05-17,Abuja
+21,Headphones,Tech,4,100,2023-04-08,Kano
+22,Table,Furniture,5,250,2023-02-26,Kano
+23,Laptop,Tech,2,700,2023-01-09,Kano
+24,Book,Stationery,3,15,2023-01-17,Abuja
+25,Chair,Furniture,3,150,2023-02-24,Port Harcourt
+26,Book,Stationery,4,15,2023-02-06,Kano
+27,Headphones,Tech,2,100,2023-05-24,Ibadan
+28,Shirt,Fashion,5,30,2023-04-20,Ibadan
+29,Book,Stationery,3,15,2023-02-26,Abuja
+30,Bag,Stationery,4,40,2023-01-24,Lagos
+31,Phone,Tech,2,500,2023-06-10,Abuja
+32,Table,Furniture,4,250,2023-06-02,Lagos
+33,Book,Stationery,4,15,2023-06-02,Port Harcourt
+34,Bag,Stationery,3,40,2023-05-22,Lagos
+35,Table,Furniture,1,250,2023-06-24,Ibadan
+36,Shirt,Fashion,3,30,2023-01-29,Kano
+37,Book,Stationery,2,15,2023-04-27,Lagos
+38,Shirt,Fashion,5,30,2023-02-15,Ibadan
+39,Phone,Tech,3,500,2023-06-13,Ibadan
+40,Chair,Furniture,2,150,2023-02-09,Kano
+41,Headphones,Tech,5,100,2023-05-16,Lagos
+42,Chair,Furniture,3,150,2023-05-06,Lagos
+43,Phone,Tech,3,500,2023-03-20,Abuja
+44,Laptop,Tech,2,700,2023-05-26,Lagos
+45,Phone,Tech,4,500,2023-01-18,Ibadan
+46,Headphones,Tech,2,100,2023-06-18,Port Harcourt
+47,Bag,Stationery,2,40,2023-03-09,Ibadan
+48,Chair,Furniture,4,150,2023-02-24,Ibadan
+49,Shoes,Fashion,3,50,2023-04-13,Kano
+50,Pen,Stationery,5,5,2023-04-26,Lagos
+51,Shoes,Fashion,2,50,2023-01-17,Kano
+52,Laptop,Tech,5,700,2023-05-22,Abuja
+53,Chair,Furniture,2,150,2023-01-02,Lagos
+54,Table,Furniture,1,250,2023-02-28,Lagos
+55,Laptop,Tech,3,700,2023-01-19,Ibadan
+56,Shoes,Fashion,3,50,2023-06-21,Port Harcourt
+57,Shoes,Fashion,5,50,2023-02-03,Ibadan
+58,Chair,Furniture,4,150,2023-03-04,Port Harcourt
+59,Book,Stationery,2,15,2023-01-25,Lagos
+60,Table,Furniture,4,250,2023-04-01,Port Harcourt
+61,Book,Stationery,4,15,2023-01-14,Lagos
+62,Laptop,Tech,4,700,2023-03-28,Lagos
+63,Shoes,Fashion,2,50,2023-02-18,Ibadan
+64,Pen,Stationery,2,5,2023-04-19,Abuja
+65,Shirt,Fashion,4,30,2023-03-05,Lagos
+66,Pen,Stationery,5,5,2023-01-26,Lagos
+67,Table,Furniture,5,250,2023-01-04,Lagos
+68,Shoes,Fashion,2,50,2023-04-15,Port Harcourt
+69,Pen,Stationery,2,5,2023-04-13,Lagos
+70,Headphones,Tech,4,100,2023-01-01,Port Harcourt
+71,Shirt,Fashion,4,30,2023-03-15,Port Harcourt
+72,Bag,Stationery,4,40,2023-02-09,Abuja
+73,Shirt,Fashion,2,30,2023-01-15,Ibadan
+74,Bag,Stationery,1,40,2023-03-22,Lagos
+75,Laptop,Tech,5,700,2023-05-03,Ibadan
+76,Bag,Stationery,2,40,2023-01-15,Ibadan
+77,Phone,Tech,2,500,2023-01-18,Ibadan
+78,Phone,Tech,2,500,2023-04-14,Lagos
+79,Chair,Furniture,2,150,2023-05-29,Ibadan
+80,Laptop,Tech,5,700,2023-01-21,Port Harcourt
+81,Table,Furniture,5,250,2023-05-25,Ibadan
+82,Watch,Fashion,3,120,2023-02-22,Kano
+83,Shoes,Fashion,3,50,2023-04-12,Abuja
+84,Table,Furniture,3,250,2023-04-28,Kano
+85,Phone,Tech,1,500,2023-04-28,Ibadan
+86,Chair,Furniture,1,150,2023-01-19,Ibadan
+87,Shoes,Fashion,5,50,2023-03-09,Abuja
+88,Watch,Fashion,1,120,2023-03-04,Kano
+89,Shirt,Fashion,2,30,2023-04-23,Ibadan
+90,Shirt,Fashion,5,30,2023-06-17,Ibadan
+91,Laptop,Tech,5,700,2023-03-18,Lagos
+92,Headphones,Tech,3,100,2023-01-30,Lagos
+93,Bag,Stationery,2,40,2023-03-11,Kano
+94,Chair,Furniture,2,150,2023-03-29,Abuja
+95,Table,Furniture,3,250,2023-05-10,Port Harcourt
+96,Shirt,Fashion,1,30,2023-01-24,Port Harcourt
+97,Shirt,Fashion,1,30,2023-01-01,Kano
+98,Headphones,Tech,3,100,2023-02-11,Port Harcourt
+99,Bag,Stationery,4,40,2023-05-24,Lagos
+100,Phone,Tech,1,500,2023-06-26,Abuja
+101,Bag,Stationery,1,40,2023-04-05,Ibadan
+102,Bag,Stationery,2,40,2023-04-21,Abuja
+103,Laptop,Tech,3,700,2023-04-04,Lagos
+104,Watch,Fashion,2,120,2023-06-24,Abuja
+105,Table,Furniture,1,250,2023-04-01,Ibadan
+106,Book,Stationery,5,15,2023-02-09,Abuja
+107,Headphones,Tech,2,100,2023-04-16,Lagos
+108,Headphones,Tech,3,100,2023-04-16,Abuja
+109,Shirt,Fashion,2,30,2023-06-29,Lagos
+110,Book,Stationery,1,15,2023-05-01,Abuja
+111,Shoes,Fashion,4,50,2023-03-31,Kano
+112,Shoes,Fashion,2,50,2023-01-07,Abuja
+113,Book,Stationery,3,15,2023-03-13,Lagos
+114,Shirt,Fashion,3,30,2023-06-14,Ibadan
+115,Book,Stationery,5,15,2023-03-26,Lagos
+116,Phone,Tech,3,500,2023-02-15,Ibadan
+117,Shirt,Fashion,1,30,2023-01-28,Ibadan
+118,Book,Stationery,3,15,2023-03-22,Port Harcourt
+119,Chair,Furniture,5,150,2023-01-30,Port Harcourt
+120,Chair,Furniture,2,150,2023-03-07,Lagos
+121,Book,Stationery,1,15,2023-05-14,Ibadan
+122,Table,Furniture,2,250,2023-04-04,Port Harcourt
+123,Phone,Tech,3,500,2023-06-09,Kano
+124,Table,Furniture,1,250,2023-03-18,Ibadan
+125,Shirt,Fashion,4,30,2023-03-25,Port Harcourt
+126,Shirt,Fashion,5,30,2023-02-02,Abuja
+127,Book,Stationery,4,15,2023-06-23,Abuja
+128,Chair,Furniture,5,150,2023-03-19,Port Harcourt
+129,Bag,Stationery,1,40,2023-03-19,Kano
+130,Shoes,Fashion,4,50,2023-05-29,Ibadan
+131,Table,Furniture,3,250,2023-04-30,Port Harcourt
+132,Pen,Stationery,2,5,2023-05-11,Port Harcourt
+133,Headphones,Tech,1,100,2023-03-14,Ibadan
+134,Table,Furniture,5,250,2023-03-27,Lagos
+135,Shoes,Fashion,3,50,2023-02-27,Abuja
+136,Headphones,Tech,1,100,2023-01-12,Abuja
+137,Pen,Stationery,5,5,2023-01-19,Port Harcourt
+138,Book,Stationery,5,15,2023-02-19,Port Harcourt
+139,Pen,Stationery,4,5,2023-03-04,Abuja
+140,Table,Furniture,1,250,2023-01-28,Port Harcourt
+141,Shoes,Fashion,2,50,2023-06-28,Ibadan
+142,Pen,Stationery,1,5,2023-05-23,Abuja
+143,Phone,Tech,4,500,2023-02-04,Port Harcourt
+144,Table,Furniture,5,250,2023-05-24,Ibadan
+145,Watch,Fashion,4,120,2023-06-06,Ibadan
+146,Book,Stationery,5,15,2023-04-25,Abuja
+147,Pen,Stationery,4,5,2023-03-08,Abuja
+148,Table,Furniture,3,250,2023-05-14,Port Harcourt
+149,Table,Furniture,2,250,2023-03-12,Port Harcourt
+150,Phone,Tech,3,500,2023-03-02,Kano
+151,Watch,Fashion,3,120,2023-05-19,Lagos
+152,Headphones,Tech,2,100,2023-03-01,Port Harcourt
+153,Headphones,Tech,2,100,2023-01-17,Port Harcourt
+154,Book,Stationery,3,15,2023-05-19,Port Harcourt
+155,Book,Stationery,1,15,2023-02-22,Port Harcourt
+156,Book,Stationery,5,15,2023-06-28,Lagos
+157,Chair,Furniture,4,150,2023-05-03,Lagos
+158,Watch,Fashion,3,120,2023-04-10,Port Harcourt
+159,Bag,Stationery,5,40,2023-06-04,Abuja
+160,Pen,Stationery,2,5,2023-03-11,Port Harcourt
+161,Pen,Stationery,1,5,2023-04-10,Kano
+162,Table,Furniture,4,250,2023-02-12,Port Harcourt
+163,Headphones,Tech,5,100,2023-05-17,Lagos
+164,Book,Stationery,5,15,2023-05-25,Lagos
+165,Phone,Tech,4,500,2023-02-04,Port Harcourt
+166,Headphones,Tech,1,100,2023-03-08,Port Harcourt
+167,Watch,Fashion,2,120,2023-04-27,Kano
+168,Watch,Fashion,4,120,2023-03-13,Port Harcourt
+169,Shirt,Fashion,1,30,2023-05-01,Lagos
+170,Bag,Stationery,1,40,2023-03-31,Abuja
+171,Table,Furniture,1,250,2023-06-16,Lagos
+172,Laptop,Tech,2,700,2023-02-21,Lagos
+173,Chair,Furniture,2,150,2023-03-03,Abuja
+174,Pen,Stationery,1,5,2023-05-25,Abuja
+175,Pen,Stationery,3,5,2023-04-05,Abuja
+176,Chair,Furniture,5,150,2023-01-30,Abuja
+177,Shirt,Fashion,1,30,2023-05-29,Lagos
+178,Shirt,Fashion,5,30,2023-06-23,Port Harcourt
+179,Book,Stationery,2,15,2023-01-20,Ibadan
+180,Table,Furniture,2,250,2023-01-27,Kano
+181,Table,Furniture,5,250,2023-01-31,Ibadan
+182,Laptop,Tech,3,700,2023-05-17,Port Harcourt
+183,Table,Furniture,3,250,2023-01-18,Ibadan
+184,Table,Furniture,3,250,2023-01-04,Port Harcourt
+185,Pen,Stationery,1,5,2023-04-21,Kano
+186,Table,Furniture,4,250,2023-02-09,Port Harcourt
+187,Headphones,Tech,5,100,2023-06-16,Kano
+188,Chair,Furniture,5,150,2023-05-04,Port Harcourt
+189,Book,Stationery,5,15,2023-03-10,Kano
+190,Shoes,Fashion,1,50,2023-03-13,Port Harcourt
+191,Shoes,Fashion,4,50,2023-05-26,Ibadan
+192,Table,Furniture,4,250,2023-03-28,Lagos
+193,Pen,Stationery,3,5,2023-02-16,Port Harcourt
+194,Shoes,Fashion,3,50,2023-03-08,Kano
+195,Shirt,Fashion,5,30,2023-06-29,Kano
+196,Bag,Stationery,1,40,2023-05-13,Abuja
+197,Phone,Tech,2,500,2023-04-15,Port Harcourt
+198,Bag,Stationery,2,40,2023-06-26,Port Harcourt
+199,Table,Furniture,4,250,2023-04-25,Lagos
+200,Phone,Tech,3,500,2023-02-26,Port Harcourt
